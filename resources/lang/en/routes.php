@@ -1,0 +1,9 @@
+<?php
+    return[
+        'home'=>'home',
+        'about'=>'about',
+        'areas'=>'industries',
+        'contact'=>'contact',
+        'blog'=>'blog',
+        'show'=>'show',
+    ];
